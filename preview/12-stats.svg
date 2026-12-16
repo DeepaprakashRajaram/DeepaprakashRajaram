@@ -4,7 +4,7 @@
         <text x="20" y="30" font-weight="bold" font-size="16">GitHub Statistics</text>
         
         <text x="20" y="60">Total Stars:</text>
-        <text x="180" y="60" fill="#0366D6" font-weight="bold">2</text>
+        <text x="180" y="60" fill="#0366D6" font-weight="bold">4</text>
         
         <text x="20" y="85">Commits (1y):</text>
         <text x="180" y="85" fill="#0366D6" font-weight="bold">81</text>
